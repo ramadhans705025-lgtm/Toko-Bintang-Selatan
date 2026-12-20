@@ -1,0 +1,267 @@
+/* HALAMAN AUTENTIKASI (LOGIN, REGISTER, LUPA PASSWORD) */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111827;
+    line-height: 1.5;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 16px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 28px 26px;
+    background-color: #ffffff;
+    border: 1.5px solid #1f2937;
+    border-radius: 8px;
+}
+
+.auth-title {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.25;
+    color: #111827;
+}
+
+.auth-subtitle {
+    margin: 0 0 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #1f2937;
+}
+
+
+/* Alert / Notifikasi */
+
+.auth-alert {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    line-height: 1.4;
+}
+
+.auth-alert-error {
+    background-color: #fef2f2;
+    border: 1.5px solid #b91c1c;
+    color: #b91c1c;
+}
+
+.auth-alert-warning {
+    background-color: #fffbeb;
+    border: 1.5px solid #b45309;
+    color: #92400e;
+}
+
+.auth-alert-success {
+    background-color: #f0fdf4;
+    border: 1.5px solid #15803d;
+    color: #166534;
+}
+
+.auth-alert-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.auth-alert-list li+li {
+    margin-top: 4px;
+}
+
+
+/* Form Input */
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-field {
+    margin-bottom: 14px;
+}
+
+.auth-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #111827;
+    background-color: #ffffff;
+    border: 1.25px solid #6b7280;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-input::placeholder {
+    color: #6b7280;
+}
+
+.auth-input:focus {
+    border-color: #0d2b52;
+    box-shadow: 0 0 0 3px rgba(13, 43, 82, 0.14);
+}
+
+.auth-input-error {
+    border-color: #b91c1c;
+}
+
+.auth-input-error:focus {
+    border-color: #b91c1c;
+    box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.14);
+}
+
+.auth-hint {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.35;
+}
+
+
+/* Link Lupa Password */
+
+.auth-forgot-wrap {
+    margin: -6px 0 16px;
+    text-align: right;
+}
+
+.auth-forgot-link {
+    font-size: 13px;
+    color: #1f2937;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.auth-forgot-link:hover {
+    color: #0d2b52;
+}
+
+
+/* Tombol Utama */
+
+.auth-submit-btn {
+    width: 100%;
+    padding: 11px 16px;
+    background-color: #0d2b52;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.auth-submit-btn:hover {
+    background-color: #091f3d;
+}
+
+.auth-btn-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+/* Kotak Info (Halaman Lupa Password) */
+
+.auth-info-box {
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.auth-info-text {
+    margin: 0;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.55;
+}
+
+.auth-info-text+.auth-info-text {
+    margin-top: 10px;
+}
+
+
+/* Footer Link */
+
+.auth-footer {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    font-size: 13.5px;
+    color: #374151;
+}
+
+.auth-footer p {
+    margin: 0;
+}
+
+.auth-text-link {
+    color: #0d2b52;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.auth-text-link:hover {
+    color: #091f3d;
+}
+
+.auth-back-wrap {
+    margin-top: 8px !important;
+}
+
+.auth-back-link {
+    font-size: 13px;
+    color: #4b5563;
+    text-decoration: none;
+}
+
+.auth-back-link:hover {
+    color: #0d2b52;
+    text-decoration: underline;
+}
+
+
+/* Responsif Layar HP */
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 24px 20px 22px;
+    }
+    .auth-title {
+        font-size: 21px;
+    }
+}
