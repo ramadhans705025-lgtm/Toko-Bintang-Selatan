@@ -199,4 +199,13 @@ class AuthController extends Controller
 
         return redirect('/pelanggan');
     }
+
+    private function redirectBerdasarkanRole(?string $role)
+{
+    return match ($role) {
+        'admin' => redirect('/admin'),
+        'pemilik' => redirect('/pemilik'),
+        default => redirect('/pelanggan'),
+    };
+}
 }
