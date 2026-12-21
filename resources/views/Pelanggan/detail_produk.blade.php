@@ -18,15 +18,7 @@
             }
         }
 
-        $ukuranDb = trim((string) ($produk->ukuran ?? ''));
-        $kategoriAllSize = ['sejadah', 'sorban', 'kain kebat'];
-        $kategoriProduk = strtolower(trim((string) ($produk->kategori ?? '')));
-
-        if (in_array($kategoriProduk, $kategoriAllSize, true) || strcasecmp($ukuranDb, 'All Size') === 0) {
-            $ukuranList = [$ukuranDb !== '' ? $ukuranDb : 'All Size'];
-        } else {
-            $ukuranList = ['S', 'M', 'L', 'XL'];
-        }
+        $ukuranList = ['S', 'M', 'L', 'XL'];
         $ukuranDefault = '';
         $stokMaks = max(1, (int) ($produk->stok ?? 1));
     @endphp
