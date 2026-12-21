@@ -28,6 +28,7 @@
             $ukuranList = ['S', 'M', 'L', 'XL'];
         }
         $ukuranDefault = '';
+        $stokMaks = max(1, (int) ($produk->stok ?? 1));
     @endphp
 
     <div class="detail-back-wrap">
