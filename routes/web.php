@@ -17,12 +17,11 @@ Route::get('/', function () {
     return redirect('/pelanggan' . ($query ? '?' . $query : ''));
 });
 
-// Rute Autentikasi Pelanggan (Login, Register, Lupa Password, Logout)
+// Rute Autentikasi Pelanggan (Login, Register, Logout)
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class, 'login']);
 Route::get('/register', [AuthController::class, 'showRegister']);
 Route::post('/register', [AuthController::class, 'register']);
-Route::get('/lupa-password', [AuthController::class, 'lupaPassword']);
 Route::post('/logout', [AuthController::class, 'logout']);
 
 // Rute Autentikasi Admin & Pemilik (wajib di luar middleware role:admin)

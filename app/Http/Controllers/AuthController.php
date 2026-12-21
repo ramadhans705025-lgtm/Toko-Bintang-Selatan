@@ -169,35 +169,6 @@ class AuthController extends Controller
         return $this->redirectPelangganSetelahAuth($request);
     }
 
-    public function lupaPassword()
-    {
-        return view('Auth.lupa_password');
-    }
-
-    public function logout(Request $request)
-    {
-        $role = Auth::user()?->role;
-
-        Auth::logout();
-        $request->session()->invalidate();
-        $request->session()->regenerateToken();
-
-        $redirectTujuan = in_array($role, ['admin', 'pemilik'], true)
-            ? '/admin/login'
-            : '/login';
-
-        return redirect($redirectTujuan)->with('auth_success', 'Anda berhasil keluar.');
-    }
-
-    private function redirectBerdasarkanRole(?string $role)
-    {
-        return match ($role) {
-            'admin' => redirect('/admin'),
-            'pemilik' => redirect('/pemilik'),
-            default => redirect('/pelanggan'),
-        };
-    }
-
     private function redirectPelangganSetelahAuth(Request $request)
     {
         $intended = $request->session()->pull('url.intended');

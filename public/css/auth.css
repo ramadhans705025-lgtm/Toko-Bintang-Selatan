@@ -145,25 +145,6 @@ body {
 }
 
 
-/* Link Lupa Password */
-
-.auth-forgot-wrap {
-    margin: -6px 0 16px;
-    text-align: right;
-}
-
-.auth-forgot-link {
-    font-size: 13px;
-    color: #1f2937;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-
-.auth-forgot-link:hover {
-    color: #0d2b52;
-}
-
-
 /* Tombol Utama */
 
 .auth-submit-btn {
@@ -188,28 +169,6 @@ body {
     display: block;
     text-align: center;
     text-decoration: none;
-}
-
-
-/* Kotak Info (Halaman Lupa Password) */
-
-.auth-info-box {
-    margin-bottom: 20px;
-    padding: 14px 16px;
-    background-color: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-}
-
-.auth-info-text {
-    margin: 0;
-    font-size: 14px;
-    color: #334155;
-    line-height: 1.55;
-}
-
-.auth-info-text+.auth-info-text {
-    margin-top: 10px;
 }
 
 

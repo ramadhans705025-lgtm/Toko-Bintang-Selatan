@@ -67,10 +67,6 @@
                     >
                 </div>
 
-                <div class="auth-forgot-wrap">
-                    <a href="{{ url('/lupa-password') }}" class="auth-forgot-link">Lupa password?</a>
-                </div>
-
                 <button type="submit" class="auth-submit-btn">Login</button>
             </form>
 
