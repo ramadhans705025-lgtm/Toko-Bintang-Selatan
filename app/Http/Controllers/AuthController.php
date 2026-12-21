@@ -169,6 +169,21 @@ class AuthController extends Controller
         return $this->redirectPelangganSetelahAuth($request);
     }
 
+    public function logout(Request $request)
+{
+    $role = Auth::user()->role ?? null;
+
+    Auth::logout();
+    $request->session()->invalidate();
+    $request->session()->regenerateToken();
+
+    if (in_array($role, ['admin', 'pemilik'])) {
+        return redirect('/admin/login');
+    }
+
+    return redirect('/login');
+}
+
     private function redirectPelangganSetelahAuth(Request $request)
     {
         $intended = $request->session()->pull('url.intended');
