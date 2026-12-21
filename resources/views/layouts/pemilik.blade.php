@@ -24,9 +24,9 @@
                 <a href="{{ url('/pemilik/rekap') }}" class="menu-item {{ request()->is('pemilik/rekap*') ? 'active' : '' }}">
                     Rekap Penjualan
                 </a>
-                <form action="{{ url('/logout') }}" method="POST">
+                <form action="{{ url('/logout') }}" method="POST" class="sidebar-logout-form">
                     @csrf
-                    <button type="submit">Keluar</button>
+                    <button type="submit" class="menu-item menu-btn">Keluar</button>
                 </form>
             </nav>
         </aside>
