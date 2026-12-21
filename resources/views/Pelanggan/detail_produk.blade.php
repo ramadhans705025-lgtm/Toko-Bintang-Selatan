@@ -18,17 +18,16 @@
             }
         }
 
-        $kategoriTanpaUkuran = ['sejadah', 'sorban', 'kain kebat'];
+        $ukuranDb = trim((string) ($produk->ukuran ?? ''));
+        $kategoriAllSize = ['sejadah', 'sorban', 'kain kebat'];
         $kategoriProduk = strtolower(trim((string) ($produk->kategori ?? '')));
-        $punyaUkuran = !in_array($kategoriProduk, $kategoriTanpaUkuran, true);
-        $ukuranList = $punyaUkuran ? ['S', 'M', 'L', 'XL'] : [];
+
+        if (in_array($kategoriProduk, $kategoriAllSize, true) || strcasecmp($ukuranDb, 'All Size') === 0) {
+            $ukuranList = [$ukuranDb !== '' ? $ukuranDb : 'All Size'];
+        } else {
+            $ukuranList = ['S', 'M', 'L', 'XL'];
+        }
         $ukuranDefault = '';
-        $kategoriTanpaUkuran = ['sejadah', 'sorban', 'kain kebat'];
-        $kategoriProduk = strtolower(trim((string) ($produk->kategori ?? '')));
-        $punyaUkuran = !in_array($kategoriProduk, $kategoriTanpaUkuran, true);
-        $ukuranList = $punyaUkuran ? ['S', 'M', 'L', 'XL'] : [];
-        $ukuranDefault = '';
-        $stokMaks = max(1, (int) ($produk->stok ?? 1));
     @endphp
 
     <div class="detail-back-wrap">
