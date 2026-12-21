@@ -5,10 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Pemilik - Toko Bintang Selatan')</title>
     <link rel="stylesheet" href="{{ asset('css/admin.css') }}">
-    {{-- Sebelum (salah) --}}
-    <link rel="stylesheet" href="{{ assest('css/pemilik.css') }}">
-
-    {{-- Sesudah (benar) --}}
     <link rel="stylesheet" href="{{ asset('css/pemilik.css') }}">
 </head>
 <body>
