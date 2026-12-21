@@ -33,23 +33,6 @@
         </div>
     @endif
 
-    {{-- 2. 3 Kartu Ringkasan Bobot SMART --}}
-    <div class="cards-row">
-        <div class="stat-card">
-            <div class="stat-label">C1 — Penjualan (Benefit)</div>
-            <div class="stat-value">50% <span style="font-size: 14px; font-weight: normal; color: #666666;">(0,5)</span></div>
-        </div>
-
-        <div class="stat-card">
-            <div class="stat-label">C2 — Stok (Cost)</div>
-            <div class="stat-value">10% <span style="font-size: 14px; font-weight: normal; color: #666666;">(0,1)</span></div>
-        </div>
-
-        <div class="stat-card">
-            <div class="stat-label">C3 — Harga (Benefit)</div>
-            <div class="stat-value">40% <span style="font-size: 14px; font-weight: normal; color: #666666;">(0,4)</span></div>
-        </div>
-    </div>
 
     {{-- 3. Tabel Hasil Peringkat Rekomendasi --}}
     <h2 class="section-title">Hasil Peringkat Rekomendasi</h2>
